@@ -44,7 +44,7 @@ runStaticOptimization(
 - workdir, cli, timeout_sec, fail_on_error:
 
   Passed to
-  [`PhysioOpenSim::opensimRunSO()`](https://x-biosignal.github.io/PhysioOpenSim//reference/opensimRunSO.html)
+  [`PhysioOpenSim::opensimRunSO()`](https://x-biosignal.github.io/PhysioOpenSim/reference/opensimRunSO.html)
   for the OpenSim backend.
 
 - ...:

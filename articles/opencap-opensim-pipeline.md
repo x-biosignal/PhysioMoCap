@@ -4,8 +4,6 @@
 
 library(PhysioMoCap)
 #> Loading required package: PhysioExperiment
-#> Warning: replacing previous import 'S4Arrays::makeNindexFromArrayViewport' by
-#> 'DelayedArray::makeNindexFromArrayViewport' when loading 'SummarizedExperiment'
 #> 
 #> Attaching package: 'PhysioMoCap'
 #> The following object is masked from 'package:PhysioExperiment':
@@ -127,7 +125,7 @@ moments <- inverseDynamics3D(res$motion)          # or read res$outputs$id
   this wrapper infers. Run them with
   [`run_opensim_toolchain()`](https://x-biosignal.github.io/PhysioMoCap/reference/run_opensim_toolchain.md)
   together with
-  [`PhysioOpenSim::opensimWriteCMCSetupFromTemplate()`](https://x-biosignal.github.io/PhysioOpenSim//reference/opensimWriteCMCSetupFromTemplate.html)
+  [`PhysioOpenSim::opensimWriteCMCSetupFromTemplate()`](https://x-biosignal.github.io/PhysioOpenSim/reference/opensimWriteCMCSetupFromTemplate.html)
   / `opensimWriteRRASetupFromTemplate()`.
 - **CI.** The actual OpenSim execution is exercised only where a backend
   is present; continuous integration installs no OpenSim, so those steps

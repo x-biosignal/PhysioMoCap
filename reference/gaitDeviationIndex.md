@@ -25,7 +25,7 @@ gaitDeviationIndex(kinematics, norm = NULL, basis = NULL, n_features = 15L)
 - norm:
 
   A `gait_norm` reference (from
-  [`PhysioGaitNorm::loadGaitNorm()`](https://x-biosignal.github.io/PhysioGaitNorm//reference/loadGaitNorm.html));
+  [`PhysioGaitNorm::loadGaitNorm()`](https://x-biosignal.github.io/PhysioGaitNorm/reference/loadGaitNorm.html));
   if `NULL`, loaded from PhysioGaitNorm. Ignored when `basis` is
   supplied.
 

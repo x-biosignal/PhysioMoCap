@@ -28,8 +28,6 @@ prediction/reference pairs (`.csv`, `.mot`, `.sto`, `.trc`).
 
 library(PhysioMoCap)
 #> Loading required package: PhysioExperiment
-#> Warning: replacing previous import 'S4Arrays::makeNindexFromArrayViewport' by
-#> 'DelayedArray::makeNindexFromArrayViewport' when loading 'SummarizedExperiment'
 #> 
 #> Attaching package: 'PhysioMoCap'
 #> The following object is masked from 'package:PhysioExperiment':
@@ -53,7 +51,7 @@ Write the template to CSV if needed:
 tmp_manifest <- tempfile("benchmark_manifest_", fileext = ".csv")
 writeBenchmarkManifest(tmp_manifest, n = 2, overwrite = TRUE)
 tmp_manifest
-#> [1] "/tmp/RtmpusUh9s/benchmark_manifest_2ab66cf80b46.csv"
+#> [1] "/tmp/Rtmp4V49O0/benchmark_manifest_4ed691c44a6.csv"
 ```
 
 ## 3. Point manifest rows to your downloaded files

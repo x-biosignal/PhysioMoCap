@@ -43,9 +43,9 @@ Springer.
 
 ## See also
 
-[`fPCA()`](https://x-biosignal.r-universe.dev/PhysioExperiment/reference/fPCA.html)
-for computing fPCA results,
-[`reconstructFPCA()`](https://x-biosignal.r-universe.dev/PhysioExperiment/reference/reconstructFPCA.html)
+[`fPCA()`](https://rdrr.io/pkg/PhysioExperiment/man/fPCA.html) for
+computing fPCA results,
+[`reconstructFPCA()`](https://rdrr.io/pkg/PhysioExperiment/man/reconstructFPCA.html)
 for waveform reconstruction.
 
 ## Examples

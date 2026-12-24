@@ -1,5 +1,27 @@
 # Changelog
 
+## PhysioMoCap 0.7.6
+
+- Velocity, acceleration, jerk, speed and filtering carry the selected
+  sampling grid and actual assay names. Combining incompatible clocks
+  now raises an error. Resampling replaces superseded rate tags.
+
+- [`jointWork()`](https://x-biosignal.github.io/PhysioMoCap/reference/jointWork.md)
+  now integrates with the actual spacing of selected sample indices.
+  Repeated window labels no longer reuse the first window, and
+  fractional indices and non-finite rates or body masses are rejected.
+
+- [`segmentCohortCycles()`](https://x-biosignal.github.io/PhysioMoCap/reference/segmentCohortCycles.md)
+  now rejects measured sample times that disagree with the stream’s
+  offset and sampling rate. Previously a missing row could shift later
+  samples into the wrong cycle with no warning.
+
+- [`sampleEntropy()`](https://x-biosignal.github.io/PhysioMoCap/reference/sampleEntropy.md)
+  now counts matching templates of both lengths in one sweep, discarding
+  pairs outside the tolerance before checking the remaining coordinates.
+  This also speeds up entropy calculations in
+  [`swayMetrics()`](https://x-biosignal.github.io/PhysioMoCap/reference/swayMetrics.md).
+
 ## PhysioMoCap 0.7.5
 
 ### Documentation
@@ -110,11 +132,11 @@ and
 The generic functional-PCA, waveform-reliability and circular-statistics
 implementations moved to PhysioCore (their single source of truth) and
 are re-exported here, so
-[`fPCA()`](https://x-biosignal.r-universe.dev/PhysioExperiment/reference/fPCA.html)/[`reconstructFPCA()`](https://x-biosignal.r-universe.dev/PhysioExperiment/reference/reconstructFPCA.html)/[`registerCurves()`](https://x-biosignal.r-universe.dev/PhysioExperiment/reference/registerCurves.html),
-[`waveformCMC()`](https://x-biosignal.r-universe.dev/PhysioExperiment/reference/waveformCMC.html)/[`waveformICC()`](https://x-biosignal.r-universe.dev/PhysioExperiment/reference/waveformICC.html)/[`waveformReliability()`](https://x-biosignal.r-universe.dev/PhysioExperiment/reference/waveformReliability.html)
+[`fPCA()`](https://rdrr.io/pkg/PhysioExperiment/man/fPCA.html)/[`reconstructFPCA()`](https://rdrr.io/pkg/PhysioExperiment/man/reconstructFPCA.html)/[`registerCurves()`](https://rdrr.io/pkg/PhysioExperiment/man/registerCurves.html),
+[`waveformCMC()`](https://rdrr.io/pkg/PhysioExperiment/man/waveformCMC.html)/[`waveformICC()`](https://rdrr.io/pkg/PhysioExperiment/man/waveformICC.html)/[`waveformReliability()`](https://rdrr.io/pkg/PhysioExperiment/man/waveformReliability.html)
 and
-[`circularSummary()`](https://x-biosignal.r-universe.dev/PhysioExperiment/reference/circularSummary.html)/
-[`rayleighTest()`](https://x-biosignal.r-universe.dev/PhysioExperiment/reference/rayleighTest.html)/[`watsonWilliamsTest()`](https://x-biosignal.r-universe.dev/PhysioExperiment/reference/watsonWilliamsTest.html)/[`circularLinearCorrelation()`](https://x-biosignal.r-universe.dev/PhysioExperiment/reference/circularLinearCorrelation.html)
+[`circularSummary()`](https://rdrr.io/pkg/PhysioExperiment/man/circularSummary.html)/
+[`rayleighTest()`](https://rdrr.io/pkg/PhysioExperiment/man/rayleighTest.html)/[`watsonWilliamsTest()`](https://rdrr.io/pkg/PhysioExperiment/man/watsonWilliamsTest.html)/[`circularLinearCorrelation()`](https://rdrr.io/pkg/PhysioExperiment/man/circularLinearCorrelation.html)
 behave exactly as before. The ggplot2 visualiser
 [`plotFPCA()`](https://x-biosignal.github.io/PhysioMoCap/reference/plotFPCA.md)
 stays in this package.

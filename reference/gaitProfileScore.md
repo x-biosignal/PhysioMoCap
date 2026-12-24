@@ -24,7 +24,7 @@ gaitProfileScore(kinematics, norm = NULL)
 - norm:
 
   A `gait_norm` normative reference (from
-  [`PhysioGaitNorm::loadGaitNorm()`](https://x-biosignal.github.io/PhysioGaitNorm//reference/loadGaitNorm.html));
+  [`PhysioGaitNorm::loadGaitNorm()`](https://x-biosignal.github.io/PhysioGaitNorm/reference/loadGaitNorm.html));
   if `NULL`, the default reference is loaded from PhysioGaitNorm.
 
 ## Value

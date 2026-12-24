@@ -25,7 +25,7 @@ runRRA(
 - workdir, cli, timeout_sec, fail_on_error:
 
   Passed to
-  [`PhysioOpenSim::opensimRunRRA()`](https://x-biosignal.github.io/PhysioOpenSim//reference/opensimRunRRA.html).
+  [`PhysioOpenSim::opensimRunRRA()`](https://x-biosignal.github.io/PhysioOpenSim/reference/opensimRunRRA.html).
 
 ## Value
 

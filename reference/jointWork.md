@@ -36,8 +36,11 @@ jointWork(power, sampling_rate, body_mass = NULL, windows = NULL)
   Optional named list of integer index vectors, each selecting the
   samples of one gait cycle or phase (e.g. from
   [`segmentPhases()`](https://x-biosignal.github.io/PhysioMoCap/reference/segmentPhases.md)).
-  Work is computed independently within each window. If `NULL`, work is
-  computed over the whole series (window label `"full"`).
+  Work is computed independently within each window. Indices must be
+  strictly increasing. Nonconsecutive indices use elapsed time between
+  selected samples, with linear interpolation in the trapezoidal rule.
+  If `NULL`, work is computed over the whole series (window label
+  `"full"`).
 
 ## Value
 
@@ -62,7 +65,7 @@ t <- seq(0, 1, length.out = 101)
 power <- 100 * sin(2 * pi * t)
 jointWork(power, sampling_rate = 100, body_mass = 70)
 #>   window concentric_work eccentric_work     net_work concentric_work_per_kg
-#> 1   full        31.82052      -31.82052 2.220446e-16              0.4545788
+#> 1   full        31.82052      -31.82052 4.857226e-17              0.4545788
 #>   eccentric_work_per_kg net_work_per_kg
-#> 1            -0.4545788    3.172066e-18
+#> 1            -0.4545788    6.938894e-19
 ```

@@ -75,10 +75,6 @@ a point frame. This adapter does not change the signals or their local
 sample grid. Applying it after cropping requires updating the first
 frame to match the stored samples.
 
-Operates on a parsed C3D object from the optional `c3dr` package, built
-from a binary `.c3d` file, so the example cannot run offline and is not
-executed.
-
 ## References
 
 C3D.org, EVENT:TIMES:
@@ -93,7 +89,8 @@ C3D.org, EVENT:TIMES:
 
 ``` r
 if (FALSE) { # \dontrun{
-# `x` is a C3D object read via the c3dr package from a .c3d file.
-c3dEventTable(x, event_time_reference = "trial_start")
+# Requires c3dr and a file whose EVENT clock starts at trial frame 1.
+x <- readC3D("walk.c3d")
+c3dEventTable(x, event_time_reference = "trial")
 } # }
 ```

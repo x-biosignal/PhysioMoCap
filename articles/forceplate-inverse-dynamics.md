@@ -15,8 +15,6 @@ This vignette demonstrates a standard lower-limb kinetics workflow in
 
 library(PhysioMoCap)
 #> Loading required package: PhysioExperiment
-#> Warning: replacing previous import 'S4Arrays::makeNindexFromArrayViewport' by
-#> 'DelayedArray::makeNindexFromArrayViewport' when loading 'SummarizedExperiment'
 #> 
 #> Attaching package: 'PhysioMoCap'
 #> The following object is masked from 'package:PhysioExperiment':

@@ -28,7 +28,7 @@ create_schema_from_opensim(
   - a path to an `.osim` model file, or
 
   - a model summary list from
-    [`PhysioOpenSim::opensimModelSummary()`](https://x-biosignal.github.io/PhysioOpenSim//reference/opensimModelSummary.html).
+    [`PhysioOpenSim::opensimModelSummary()`](https://x-biosignal.github.io/PhysioOpenSim/reference/opensimModelSummary.html).
 
 - task_type:
 

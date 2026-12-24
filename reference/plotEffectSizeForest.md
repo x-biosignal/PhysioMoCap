@@ -59,9 +59,9 @@ Springer.
 
 ## See also
 
-[`cohensD()`](https://x-biosignal.r-universe.dev/PhysioExperiment/reference/cohensD.html)
-for computing Cohen's d effect sizes,
-[`etaSquared()`](https://x-biosignal.r-universe.dev/PhysioExperiment/reference/etaSquared.html)
+[`cohensD()`](https://rdrr.io/pkg/PhysioExperiment/man/cohensD.html) for
+computing Cohen's d effect sizes,
+[`etaSquared()`](https://rdrr.io/pkg/PhysioExperiment/man/etaSquared.html)
 for computing eta-squared effect sizes,
 [`plotCorrelationMatrix()`](https://x-biosignal.github.io/PhysioMoCap/reference/plotCorrelationMatrix.md)
 for correlation heatmaps.

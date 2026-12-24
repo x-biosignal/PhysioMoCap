@@ -22,7 +22,7 @@ pipelineCPgait(kinematics, norm = NULL, gmfcs = NULL)
 - norm:
 
   A `gait_norm` reference (from
-  [`PhysioGaitNorm::loadGaitNorm()`](https://x-biosignal.github.io/PhysioGaitNorm//reference/loadGaitNorm.html));
+  [`PhysioGaitNorm::loadGaitNorm()`](https://x-biosignal.github.io/PhysioGaitNorm/reference/loadGaitNorm.html));
   if `NULL`, the default is loaded from PhysioGaitNorm.
 
 - gmfcs:

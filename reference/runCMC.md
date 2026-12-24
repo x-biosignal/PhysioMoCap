@@ -25,7 +25,7 @@ runCMC(
 - workdir, cli, timeout_sec, fail_on_error:
 
   Passed to
-  [`PhysioOpenSim::opensimRunCMC()`](https://x-biosignal.github.io/PhysioOpenSim//reference/opensimRunCMC.html).
+  [`PhysioOpenSim::opensimRunCMC()`](https://x-biosignal.github.io/PhysioOpenSim/reference/opensimRunCMC.html).
 
 ## Value
 

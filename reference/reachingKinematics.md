@@ -45,7 +45,7 @@ reachingKinematics(
 - sampling_rate:
 
   Optional sampling frequency in Hz; defaults to
-  [`PhysioExperiment::samplingRate()`](https://x-biosignal.r-universe.dev/PhysioExperiment/reference/samplingRate.html).
+  [`PhysioExperiment::samplingRate()`](https://rdrr.io/pkg/PhysioExperiment/man/samplingRate.html).
 
 - onset_threshold:
 
